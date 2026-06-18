@@ -1,0 +1,6 @@
+{
+  "name": "Recordatorios de Pago WhatsApp",
+  "description": "Herramienta escolar para importar reportes de deudas pendientes de representantes, estructurarlas automáticamente con IA y enviar recordatorios de pago masivos y personalizados a través de WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
